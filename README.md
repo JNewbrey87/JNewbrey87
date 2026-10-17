@@ -9,11 +9,11 @@ I'm a cloud and infrastructure security professional with experience supporting 
 
 ## What I'm Building
 
-I hold an MSIT in Digital Forensics (conferred August 2026) and am working the CySA+ → SC-200 → SC-500 cert pipeline. Hands-on lab work is documented in [cloud-security-lab-notes](https://github.com/JNewbrey87/cloud-security-lab-notes): a Wazuh SIEM detection lab with eight custom MITRE ATT&CK-mapped rules and a validated multi-stage kill chain, Azure Arc and MCSB baseline work, GRC toolkit assessments against SOC 2 and GLBA frameworks, and structured study notes. The repository expands through 2026 to cover sequential Azure security projects spanning Sentinel and KQL detection engineering, Zero Trust architecture, IaC with Bicep, and threat modeling.
+I hold an MSIT in Digital Forensics (conferred August 2026) and am working the CySA+ → SC-200 → SC-500 cert pipeline. Hands-on lab work is documented in [cloud-security-lab-notes](https://github.com/JNewbrey87/cloud-security-lab-notes): a Wazuh SIEM detection lab with eight custom MITRE ATT&CK-mapped rules and a validated multi-stage kill chain, a five-lab CySA+ track covering vulnerability management, memory forensics, cloud evidence acquisition, and incident response, Azure Arc and MCSB baseline work, and GRC toolkit assessments against SOC 2 and GLBA frameworks. Next up are Azure security projects: Sentinel and KQL detection engineering, Zero Trust architecture, IaC with Bicep, and threat modeling.
 
 ## Research
 
-My master's thesis produced the **Cloud Forensic Readiness and Preservation Framework (CFRPF)**: a 38-principle architecture addressing AI auditability, evidentiary integrity, and forensic readiness in cloud and hybrid enterprise environments. It's currently being prepared for peer-reviewed publication across digital forensics, cloud security, and governance law venues. Two working papers from this research are available as preprints on SSRN: the [full framework](https://ssrn.com/abstract=7055360) and a [standalone AI auditability paper](https://ssrn.com/abstract=7101678).
+My master's thesis produced the **Cloud Forensic Readiness and Preservation Framework (CFRPF)**: a 38-principle architecture addressing AI auditability, evidentiary integrity, and forensic readiness in cloud and hybrid enterprise environments. Two working papers from this research are available as preprints on SSRN: the [full framework](https://ssrn.com/abstract=7055360) and a [standalone AI auditability paper](https://ssrn.com/abstract=7101678).
 
 See the [CFRPF repository](https://github.com/JNewbrey87/CFRPF) for more detail.
 
@@ -21,8 +21,8 @@ See the [CFRPF repository](https://github.com/JNewbrey87/CFRPF) for more detail.
 
 | Repository | Focus | Status |
 |---|---|---|
-| [CFRPF](https://github.com/JNewbrey87/CFRPF) | Cloud forensics framework; 38-principle architecture for AI auditability, evidentiary integrity, and forensic readiness in distributed cloud systems | Active — pending publication |
-| [cloud-security-lab-notes](https://github.com/JNewbrey87/cloud-security-lab-notes) | KQL queries, Wazuh detection rules, Sentinel analytic rules, Azure Policy, GRC lab assessments, and retrospective write-ups tracing a 10-year career arc into cloud security | Active — continuously updated |
+| [CFRPF](https://github.com/JNewbrey87/CFRPF) | Cloud forensics framework; 38-principle architecture for AI auditability, evidentiary integrity, and forensic readiness in distributed cloud systems | Preprints on SSRN |
+| [cloud-security-lab-notes](https://github.com/JNewbrey87/cloud-security-lab-notes) | Wazuh detection rules, a CySA+ lab track, Azure Arc and Azure Policy work, the AEGIS local AI research project, GRC lab assessments, and retrospective write-ups tracing a 10-year career arc into cloud security | Active, continuously updated |
 
 ## Connect
 
