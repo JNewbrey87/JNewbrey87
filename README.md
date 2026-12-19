@@ -3,9 +3,10 @@
 ![CompTIA Security+](https://img.shields.io/badge/CompTIA_Security%2B-Active-brightgreen?style=flat-square)
 ![CySA+](https://img.shields.io/badge/CySA%2B-In_Progress-blue?style=flat-square)
 ![SC-200](https://img.shields.io/badge/SC--200-Next_in_Sequence-lightgrey?style=flat-square&logo=microsoftazure&logoColor=white)
-![SC-500](https://img.shields.io/badge/SC--500-Planned-lightgrey?style=flat-square&logo=microsoftazure&logoColor=white)
+![SC-500](https://img.shields.io/badge/SC--500-Planned-lightgrey?style=flat-square&logo=microsoftazure&logoColor=white)  
+![TryHackMe SOC Level 1](https://img.shields.io/badge/TryHackMe-SOC_Level_1_Path_Complete-212C42?style=flat-square&logo=tryhackme&logoColor=white)
 
-I'm a SysAdmin-track IT Infrastructure Engineer working in a regulated banking environment, and a U.S. Air Force Disabled Veteran. My path here runs through 12 years in the Air Force (2005 to 2017), mostly as a Security Forces military working dog handler, federal and DoD contract work (DISA, CBP, USN, USAF, FAA), and infrastructure engineering. Where I'm headed is cloud security, specifically where it meets AI auditability, agentic security, and digital forensics.
+I'm a SysAdmin-track IT Infrastructure Engineer working in a regulated banking environment, and a U.S. Air Force Disabled Veteran. My path here runs through 12 years in the Air Force (2005 to 2017) in Security Forces, including military working dog handler duty from 2008 to 2016, then federal and DoD contract work (DISA, CBP, USN, USAF, FAA), and infrastructure engineering. Where I'm headed is infrastructure and cloud security: who gets access to what, whether the controls actually hold, and whether every decision, human or AI, can be explained afterward.
 
 ## What I'm Working On
 
